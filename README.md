@@ -1,6 +1,6 @@
 # CodeAlpha Power BI Internship Tasks
 
-## Intern: [Your Name]
+## Intern: Oluchi Muoghara
 ## Organisation: CodeAlpha
 ## Domain: Power BI / Business Intelligence
 
@@ -49,5 +49,4 @@
 ---
 
 ## Submission
-- LinkedIn Post: [add your LinkedIn post link here after posting]
 - Submitted: 10th July 2026
